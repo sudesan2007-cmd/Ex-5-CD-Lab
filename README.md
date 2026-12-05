@@ -69,7 +69,8 @@ void yyerror(const char *msg) {
 }
 ```
 # OUTPUT
-<img width="1567" height="1004" alt="image" src="https://github.com/user-attachments/assets/53b366c6-d988-43eb-ad7a-536b95350b87" />
+<img width="1567" height="1004" alt="image" src="https://github.com/user-attachments/assets/1ee58dab-3524-4d8a-bc43-e2d1ffcf752a" />
+
 
 # RESULT
 The YACC program to recognize the grammar anb where n>=10 is executed successfully and the output is verified.
